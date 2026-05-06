@@ -1,0 +1,25 @@
+# ── Excel files ───────────────────────────────────────────────────────────────
+# Commit only .bas source files, not the binary workbooks (they cannot be
+# meaningfully diffed and may contain embedded sensitive data).
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.xltx
+*.xltm
+
+# Temporary Excel lock files
+~$*.xls*
+
+# ── PDF output ────────────────────────────────────────────────────────────────
+# Generated quotes — never commit client documents
+*.pdf
+
+# ── OS artifacts ─────────────────────────────────────────────────────────────
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
